@@ -1,1 +1,1 @@
-Welcome to the penguins wiki! By: MOHAMMED ISRAIL
+Welcome to the penguins wiki!
